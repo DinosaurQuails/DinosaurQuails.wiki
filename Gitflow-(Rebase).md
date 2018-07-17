@@ -24,7 +24,7 @@ Now that you're done developing your feature, switch back to local master branch
 `git pull`
 
 ### Checkout feature branch / rebase against local master.  
-**Additionally, Git will let me know if I have any conflicts**
+_Additionally, Git will flag any conflicts_
 
 `git checkout my_cool_feature`
 
