@@ -9,22 +9,8 @@ For instance:
 
 Otherwise, use **const**. If you attempt to reassign a constant variable, the debugger will let you (or a team member working with your code) know. 
 
-Also, group them whenever possible for readability: 
+Also, group them whenever possible for readability
 
-`// bad`
-`let i;`
-`const items = getItems();`
-`let dragonball;`
-`const goSportsTeam = true;`
-`let len;`
-
-
-`// good`
-`const goSportsTeam = true;`
-`const items = getItems();`
-`let dragonball;`
-`let i;`
-`let length; `
 
 ## Arrow Functions
 `// bad`
