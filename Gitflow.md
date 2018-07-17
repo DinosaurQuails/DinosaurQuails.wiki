@@ -1,5 +1,5 @@
-## Abstract
-Git is the Version Control System (VCS) that we are using to maintain & distribute our code. It can be quite daunting to start with, so below is a (hopefully) comprehensive workflow to follow when creating features or fixing bugs.
+## Overview
+This is a non-rebase version of the gitflow that we can follow, it is fairly straight-forward and would allow for a more comprehensive pull history. The downside, as sighted in the learn app, is that over time the request history will become noisy. 
 
 ## Branches
 Whenever you add something to the codebase, be it a new feature, a bug fix, a typo correction, or anything else, you should do so on a new branch.
