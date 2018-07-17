@@ -1,5 +1,3 @@
-## General Workflow
-
 ### Fork the repo
 Cut a namespaced feature branch from master
 bug/...
