@@ -8,6 +8,7 @@ test/...
 doc/...
 refactor/...
 
+
 ### Make commits to your feature branch. Prefix each commit like so:
 (feat) Add a new feature
 (fix) Fix inconsistent tests [Fixes #0]
@@ -16,31 +17,29 @@ refactor/...
 (test) ...
 (doc) ...
 
-When you've finished with your fix or feature, **Rebase** upstream changes into your branch. submit a [pull request][] directly to master. Include a description of your changes.
-Your pull request will be reviewed by two other developers before it can be merged. Alternatively, they may have some requested changes. You should make more commits to your branch to fix these, then follow this process again from rebasing onwards.
+
+When you've finished with your fix or feature, **Rebase** upstream changes into your branch. submit a [pull request][] directly to master. Include a description of your changes. Your pull request will be reviewed by two other developers before it can be merged. Alternatively, they may have some requested changes. You should make more commits to your branch to fix these, then follow this process again from rebasing onwards.
  
 Fix any issues raised by your code reviwer, and push your fixes as a single new commit.
 Once the pull request has been reviewed, it will be merged by another member of the team. **_Do not merge your own commits_**.
-Detailed Workflow
+
+##Detailed Workflow
 Fork the repo
 Use github’s interface to make a fork of the repo, then add that repo as an upstream remote:
-
 **git remote add upstream https://github.com/reactorcore/<NAME_OF_REPO>.git**
-Cut a namespaced feature branch from master
-Your branch should follow this naming convention:
 
+Your branch should follow this naming convention:
 bug/...
 feat/...
 test/...
 doc/...
 refactor/...
 
-These commands will help you do this:
-### Creates your branch and brings you there
 ### git checkout -b `your-branch-name`
-Make commits to your feature branch.
+This creates your branch and brings you there.
 
-#### Prefix each commit like so
+### Make commits to your feature branch.
+Prefix each commit like so
 (feat) Added a new feature
 (fix) Fixed inconsistent tests [Fixes #0]
 (refactor) ...
