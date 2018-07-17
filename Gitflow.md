@@ -52,27 +52,23 @@ This is a summary, not a detailed description of everything that changed. Once y
 # git pull --rebase upstream master
 This will start the rebase process. You must commit all of your changes before doing this. If there are no conflicts, this should just roll all of your changes back on top of the changes from upstream, leading to a nice, clean, linear commit history.
 
-If there are conflicting changes, git will start yelling at you part way through the rebasing process. Git will pause rebasing to allow you to sort out the conflicts. You do this the same way you solve merge conflicts, by checking all of the files git says have been changed in both histories and picking the versions you want. Be aware that these changes will show up in your pull request, so try and incorporate upstream changes as much as possible.
+If there are conflicting changes, Git will pause rebasing to allow you to sort out the conflicts. You do this the same way you solve merge conflicts, by checking all of the files git says have been changed in both histories and picking the versions you want. Be aware that these changes will show up in your pull request, so try and incorporate upstream changes as much as possible.
 
-You pick a file by git adding it - you do not make commits during a rebase.
+You pick a file by git adding it - _**you do not make commits during a rebase**_.
 
-Once you are done fixing conflicts for a specific commit, run:
+****Once you are done fixing conflicts for a specific commit, run:
 
-git rebase --continue
+## git rebase --continue
 This will continue the rebasing process. Once you are done fixing all conflicts you should run the existing tests to make sure you didn’t break anything, then run your new tests (there are new tests, right?) and make sure they work also.
 
-If rebasing broke anything, fix it, then repeat the above process until you get here again and nothing is broken and all the tests pass.
-
-Make a pull request
+## Make a pull request
 Make a clear pull request from your fork and branch to the upstream master branch, detailing exactly what changes you made and what feature this should add. The clearer your pull request is the faster you can get your changes incorporated into this repo.
 
 Once you get back here, make a comment requesting further review and someone will look at your code again. If they like it, it will get merged, else, just repeat again.
 
-Thanks for contributing!
+## Checklist:
 
-Checklist:
-
-_ Did I cut my work branch off of master (don't cut new branches from existing feature branches)?_
+_Did I cut my work branch off of master (don't cut new branches from existing feature branches)?_
  _Did I follow the correct naming convention for my branch?_
  _Is my branch focused on a single main change?_
  _Did I rebase the upstream master branch after I finished all my work?_
