@@ -15,6 +15,6 @@ e.g. const one = 1, or let result = someNumber * someOtherNumber
 Methods should be commented with a brief description using the JSDoc style comments, which includes expected parameters. 
 
 ## Highly Recommended
-Install the airbnb linter, which will watch for the correct style as you create and commit. A guide to the install and the package itself is available here: https://www.npmjs.com/package/eslint-config-airbnb. 
+Install the airbnb linter, which will watch for the correct style as you create and commit. The package and a guide to it's installation are available here: https://www.npmjs.com/package/eslint-config-airbnb. 
 
 ### Otherwise (or in any case, rather) refer to the airbnb style guide which is available here: https://github.com/airbnb/javascript
