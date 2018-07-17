@@ -9,7 +9,7 @@ For instance:
 
 Otherwise, use **const**. If you attempt to reassign a constant variable, the debugger will let you (or a team member working with your code) know. 
 
-Also, group them whenever possible for readability
+Also, group each respective type of variable whenever possible. This is standard industry practice and honestly it's just easier to read. 
 
 
 ## Arrow Functions
