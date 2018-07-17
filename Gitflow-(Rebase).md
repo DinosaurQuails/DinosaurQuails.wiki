@@ -9,7 +9,7 @@
 
 `git checkout -b my_cool_feature`
 
-### As you go developing my feature, you’ll make a few commits… 
+### As you hack, you’ll make a few commits… 
 `git add .`
 
 `git commit -m 'This is a new commit, yay!'`
