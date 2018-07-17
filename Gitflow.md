@@ -1,11 +1,13 @@
 ### General Workflow
+
 ## Fork the repo
-## Cut a namespaced feature branch from master
+Cut a namespaced feature branch from master
 bug/...
 feat/...
 test/...
 doc/...
 refactor/...
+
 ## Make commits to your feature branch. Prefix each commit like so:
 (feat) Add a new feature
 (fix) Fix inconsistent tests [Fixes #0]
@@ -13,6 +15,7 @@ refactor/...
 (cleanup) ...
 (test) ...
 (doc) ...
+
 When you've finished with your fix or feature, **Rebase** upstream changes into your branch. submit a [pull request][] directly to master. Include a description of your changes.
 Your pull request will be reviewed by two other developers before it can be merged. Alternatively, they may have some requested changes. You should make more commits to your branch to fix these, then follow this process again from rebasing onwards.
  
@@ -22,7 +25,7 @@ Detailed Workflow
 Fork the repo
 Use github’s interface to make a fork of the repo, then add that repo as an upstream remote:
 
-## git remote add upstream https://github.com/reactorcore/<NAME_OF_REPO>.git
+**git remote add upstream https://github.com/reactorcore/<NAME_OF_REPO>.git**
 Cut a namespaced feature branch from master
 Your branch should follow this naming convention:
 
@@ -31,13 +34,13 @@ feat/...
 test/...
 doc/...
 refactor/...
+
 These commands will help you do this:
-
-## Creates your branch and brings you there
-## git checkout -b `your-branch-name`
+# Creates your branch and brings you there
+# git checkout -b `your-branch-name`
 Make commits to your feature branch.
-Prefix each commit like so
 
+# Prefix each commit like so
 (feat) Added a new feature
 (fix) Fixed inconsistent tests [Fixes #0]
 (refactor) ...
@@ -56,7 +59,7 @@ If there are conflicting changes, Git will pause rebasing to allow you to sort o
 
 You pick a file by git adding it - _**you do not make commits during a rebase**_.
 
-****Once you are done fixing conflicts for a specific commit, run:
+**Once you are done fixing conflicts for a specific commit, run:**
 
 ## git rebase --continue
 This will continue the rebasing process. Once you are done fixing all conflicts you should run the existing tests to make sure you didn’t break anything, then run your new tests (there are new tests, right?) and make sure they work also.
@@ -69,8 +72,12 @@ Once you get back here, make a comment requesting further review and someone wil
 ## Checklist:
 
 _Did I cut my work branch off of master (don't cut new branches from existing feature branches)?_
+
  _Did I follow the correct naming convention for my branch?_
+
  _Is my branch focused on a single main change?_
+
  _Did I rebase the upstream master branch after I finished all my work?_
+
 
 If you follow all of these guidelines and make good changes, you should have no problem getting your changes merged in.
