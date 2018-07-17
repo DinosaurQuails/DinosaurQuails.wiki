@@ -1,5 +1,5 @@
 ## Variable Naming
-When forming a variable name, regardless of length, try to maintain this format: nounVerb (i.e. doThing). 
+When forming a variable name, regardless of length, try to maintain this format: verbNoun (i.e. doThing). 
 
 ## const, let or var? 
 If you know a variable will change or be reassigned, use **let**. 
