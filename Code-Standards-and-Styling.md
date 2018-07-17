@@ -4,26 +4,27 @@ When forming a variable name, regardless of length, try to maintain this format:
 ## const, let or var? 
 If you know a variable will change or be reassigned, use **let**. 
 
-For instance: `(let i = 0; i < someArr.length; i++)`
+For instance: 
+`(let i = 0; i < someArr.length; i++)`
 
 Otherwise, use **const**. If you attempt to reassign a constant variable, the debugger will let you (or a team member working with your code) know. 
 
 Also, group them whenever possible for readability: 
 
-`// bad
-let i;
-const items = getItems();
-let dragonball;
-const goSportsTeam = true;
-let len;
+`// bad`
+`let i;`
+`const items = getItems();`
+`let dragonball;`
+`const goSportsTeam = true;`
+`let len;`
 
 
-// good
-const goSportsTeam = true;
-const items = getItems();
-let dragonball;
-let i;
-let length;` 
+`// good`
+`const goSportsTeam = true;`
+`const items = getItems();`
+`let dragonball;`
+`let i;`
+`let length; `
 
 ## Arrow Functions
 `// bad`
