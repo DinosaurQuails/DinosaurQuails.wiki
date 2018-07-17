@@ -1,6 +1,7 @@
 ### Update to latest master changes
 
 `git checkout master`
+
 `git pull`
 
 ### Checkout to feature branch to begin working 
@@ -10,6 +11,7 @@
 
 ### As you go developing my feature, you’ll make a few commits… 
 `git add .`
+
 `git commit -m 'This is a new commit, yay!'`
 
 _Note: it is likely that your team will have shipped some of their own changes to remote master. That’s ok, we can deal with that later._
@@ -18,17 +20,20 @@ Now that you're done developing your feature, switch back to local master branch
 
 ### Merge into remote master
 `git checkout master`
+
 `git pull`
 
 ### Checkout feature branch / rebase against local master.  
 **Additionally, Git will let me know if I have any conflicts**
 
 `git checkout my_cool_feature`
+
 `git rebase master`
 
 Now that you KNOW your feature branch is conflict free, switch back to your master branch and place my changes onto master.
 
 `git checkout master`
+
 `git rebase my_cool_feature`
 
 ### Push changes up to remote master without issues
