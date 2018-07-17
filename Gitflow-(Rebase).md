@@ -1,70 +1,35 @@
-### Fork the repo
-Cut a namespaced feature branch from master
-bug/...
-feat/...
-test/...
-doc/...
-refactor/...
+In practice: the actual commands
+On the development team I work with, we’ve successfully adopted the workflow I’m about to show you and it works well for us. If you’d like a visual representation of what each of these commands does, check out my video.
 
+When I start development I always make sure the code on my local machine is synced to the latest commit from remote master
 
-### Make commits to your feature branch. Prefix each commit like so:
-(feat) Add a new feature
-(fix) Fix inconsistent tests [Fixes #0]
-(refactor) ...
-(cleanup) ...
-(test) ...
-(doc) ...
+# With my local master branch checked out
+git pull
+Next, I’ll check out a new branch so I can write and commit code to this branch – keeping my work separated from the master branch
 
+git checkout -b my_cool_feature
+As I’m developing my feature, I’ll make a few commits…
 
-When you've finished with your fix or feature, **Rebase** upstream changes into your branch. submit a [pull request][] directly to master. Include a description of your changes. Your pull request will be reviewed by two other developers before it can be merged. Alternatively, they may have some requested changes. You should make more commits to your branch to fix these, then follow this process again from rebasing onwards.
- 
-Fix any issues raised by your code reviwer, and push your fixes as a single new commit.
-Once the pull request has been reviewed, it will be merged by another member of the team. **_Do not merge your own commits_**.
+git add .
+git commit -m 'This is a new commit, yay!'
+Note: while I’m developing it’s likely that my fellow developers will have shipped some of their own changes to remote master. That’s ok, we can deal with that later.
 
-##Detailed Workflow
-Fork the repo
-Use github’s interface to make a fork of the repo, then add that repo as an upstream remote:
-**git remote add upstream https://github.com/reactorcore/<NAME_OF_REPO>.git**
+Now that I’m done developing my feature, I want to merge my changes back into remote master. To begin this process I’ll switch back to local master branch and pull the latest changes. This ensures my local machine has any new commits submitted by my teammates.
 
-Your branch should follow this naming convention:
-bug/...
-feat/...
-test/...
-doc/...
-refactor/...
+git checkout master
+git pull
+What I want to do now is make sure my feature will jive with any new changes from remote master. To do this, I’ll checkout my feature branch and rebase against my local master. This will re-anchor my branch against the latest changes I just pulled from remote master. Additionally at this point, Git will let me know if I have any conflicts and I can take care of them on my branch
 
-### git checkout -b `your-branch-name`
-This creates your branch and brings you there.
+git checkout my_cool_feature
+git rebase master
+Now that my feature branch doesn’t have any conflicts, I can switch back to my master branch and place my changes onto master.
 
-### Make commits to your feature branch.
-Prefix each commit like so
-(feat) Added a new feature
-(fix) Fixed inconsistent tests [Fixes #0]
-(refactor) ...
-(cleanup) ...
-(test) ...
-(doc) ...
+git checkout master
+git rebase my_cool_feature
+Since I synced with remote master before doing the rebase, I should be able to push my changes up to remote master without issues.
 
+git push
 
-### Commit Message Guidelines
-This is a summary, not a detailed description of everything that changed. Once you are done making changes, you can begin the process of getting your code merged into the main repo. Step 1 is to rebase upstream changes to the master branch into yours by running this command from your branch:
-
-### git pull --rebase upstream master
-This will start the rebase process. You must commit all of your changes before doing this. If there are no conflicts, this should just roll all of your changes back on top of the changes from upstream, leading to a nice, clean, linear commit history.
-
-If there are conflicting changes, Git will pause rebasing to allow you to sort out the conflicts. You do this the same way you solve merge conflicts, by checking all of the files git says have been changed in both histories and picking the versions you want. Be aware that these changes will show up in your pull request, so try and incorporate upstream changes as much as possible.
-
-You pick a file by git adding it - _**you do not make commits during a rebase**_.
-
-**Once you are done fixing conflicts for a specific commit, run:**
-
-### git rebase --continue
-This will continue the rebasing process. Once you are done fixing all conflicts you should run the existing tests to make sure you didn’t break anything, then run your new tests (there are new tests, right?) and make sure they work also.
-
-### Make a pull request
-Make a clear pull request from your fork and branch to the upstream master branch, detailing exactly what changes you made and what feature this should add. The clearer your pull request is the faster you can get your changes incorporated into this repo.
-
-Once you get back here, make a comment requesting further review and someone will look at your code again. If they like it, it will get merged, else, just repeat again.
 
 # Checklist:
 
