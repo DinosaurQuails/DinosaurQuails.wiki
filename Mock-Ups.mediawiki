@@ -1,3 +1,5 @@
+To add as actual images, a file path must be created in our main repository. -J
+
 General Layout:
 https://drive.google.com/open?id=1Ep1MQKiVu3h3kugkxEoYkTjJvGzgB__3
 
